@@ -1,0 +1,9 @@
+body{
+    background-color: (95, 124, 211);
+    background-image: url (image());
+}
+table{
+    text-align: center;
+    margin: auto;
+
+}
